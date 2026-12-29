@@ -1,0 +1,1 @@
+import{t as e,v as t}from"./index-C54yusUd.js";import{n,t as r}from"./App-CxwKzqcu.js";var i=t();function a(){let t=e.useParams(),a=t?._splat??t?.[`*`]??``,o=`/`+String(a).replace(/^\/+/,``).replace(/\/+$/,``);return(0,i.jsx)(n,{initialPath:o,children:(0,i.jsx)(r,{})})}export{a as component};
